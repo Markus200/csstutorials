@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Paged Media Demo</title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>CSS Paged Media Example</h1>
+
+    <p>
+        This is a sample paragraph to demonstrate paged media CSS. When printing or exporting to PDF, 
+        the page size, breaks, and margins can be controlled using @page rules and related properties.
+    </p>
+
+    <p class="break-before">
+        This paragraph demonstrates page-break-before. It should start on a new page when printing.
+    </p>
+
+    <p class="break-after">
+        This paragraph demonstrates page-break-after. The next content starts on a new page when printing.
+    </p>
+
+    <p class="widows-orphans">
+        This paragraph demonstrates controlling widows and orphans. Printing engines try to avoid leaving 
+        a single line at the top or bottom of a page.
+    </p>
+
+</body>
+</html>

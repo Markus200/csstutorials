@@ -1,0 +1,62 @@
+
+/* ======================================================
+   CSS INCLUSION METHODS DEMO
+   This file demonstrates external and imported CSS
+====================================================== */
+
+
+/* ------------------------------------------------------
+   CSS COMMENTS
+   Comments help explain code and are ignored by browser
+------------------------------------------------------ */
+
+
+/* ------------------------------------------------------
+   EXTERNAL CSS RULE
+   Applied via <link> element in HTML
+------------------------------------------------------ */
+.external-text {
+    color: green;
+    font-size: 20px;
+}
+
+
+/* ------------------------------------------------------
+   IMPORTED CSS
+   Import another CSS file using @import rule
+   (Simulated here — normally imports another file)
+------------------------------------------------------ */
+@import url("other-styles.css");
+/* If the file exists, styles from it will be applied */
+
+
+/* ------------------------------------------------------
+   IMPORTED CSS DEMO STYLE
+------------------------------------------------------ */
+.imported-box {
+    background-color: lightgray;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+
+/* ------------------------------------------------------
+   CSS RULES OVERRIDING
+   ID selector overrides class selector
+   because it has higher specificity
+------------------------------------------------------ */
+#override-example {
+    color: purple;
+    font-weight: bold;
+}
+
+
+/* ------------------------------------------------------
+   HANDLING OLD BROWSERS
+   Provide fallback styles first
+------------------------------------------------------ */
+.imported-box {
+    background-color: gray;       /* Fallback color */
+    background-color: lightblue;  /* Modern browsers use this */
+}
+

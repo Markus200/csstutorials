@@ -1,0 +1,92 @@
+
+/* =======================================================
+   CSS SYNTAX & SELECTORS PRACTICAL DEMO
+   Each section demonstrates a different selector type
+======================================================= */
+
+
+/* -------------------------------
+   UNIVERSAL SELECTOR
+   Targets ALL elements on page
+-------------------------------- */
+* {
+    font-family: Arial, sans-serif;
+}
+ 
+/* -------------------------------
+   TYPE SELECTOR
+   Targets elements by tag name
+-------------------------------- */
+p {
+    color: darkblue;
+}
+
+
+/* -------------------------------
+   CLASS SELECTOR
+   Targets elements with class
+-------------------------------- */
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+
+/* -------------------------------
+   ID SELECTOR
+   Targets unique element by ID
+-------------------------------- */
+#main-title {
+    color: purple;
+    text-align: center;
+}
+
+
+/* -------------------------------
+   DESCENDANT SELECTOR
+   Targets elements inside another
+-------------------------------- */
+.container p {
+    color: green;
+}
+
+
+/* -------------------------------
+   CHILD SELECTOR
+   Targets direct children only
+-------------------------------- */
+.parent > p {
+    color: red;
+}
+
+
+/* -------------------------------
+   ATTRIBUTE SELECTOR
+   Targets elements by attribute
+-------------------------------- */
+input[type="text"] {
+    background-color: lightyellow;
+}
+
+
+/* -------------------------------
+   MULTIPLE STYLE RULES
+   Same element, multiple rules
+-------------------------------- */
+h1 {
+    font-size: 32px;
+}
+
+h1 {
+    text-decoration: underline;
+}
+
+
+/* -------------------------------
+   GROUPING SELECTORS
+   Apply same style to many elements
+-------------------------------- */
+h2, h3 {
+    color: steelblue;
+}
+

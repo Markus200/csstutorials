@@ -1,0 +1,37 @@
+/* =====================================================
+   CSS VISIBILITY DEMO
+   Demonstrates visibility: visible, hidden, collapse
+===================================================== */
+
+/* Common box style */
+div {
+    width: 300px;
+    height: 80px;
+    margin: 20px auto;
+    line-height: 80px;
+    text-align: center;
+    font-weight: bold;
+    border: 2px solid black;
+    background-color: lightcyan;
+}
+
+/* -----------------------------------------------------
+   VISIBLE
+----------------------------------------------------- */
+.visible-box {
+    visibility: visible; /* default, element is displayed */
+}
+
+/* -----------------------------------------------------
+   HIDDEN
+----------------------------------------------------- */
+.hidden-box {
+    visibility: visible; /* invisible, still takes up space */
+}
+
+/* -----------------------------------------------------
+   COLLAPSE (table rows or columns)
+----------------------------------------------------- */
+.collapsed-row {
+    visibility: collapse; /* removes row from display */
+}

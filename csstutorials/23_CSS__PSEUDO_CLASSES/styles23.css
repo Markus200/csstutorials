@@ -1,0 +1,51 @@
+/* =====================================================
+   CSS PSEUDO-CLASSES DEMO
+   Demonstrates :link, :visited, :hover, :active, :focus,
+   :first-child, :lang
+===================================================== */
+
+/* -----------------------------------------------------
+   LINK STATES
+----------------------------------------------------- */
+a:link {
+    color: blue;        /* unvisited links */
+}
+
+a:visited {
+    color: purple;      /* visited links */
+}
+
+a:hover {
+    color: red;         /* mouse over link */
+}
+
+a:active {
+    color: orange;      /* link while being clicked */
+}
+
+/* -----------------------------------------------------
+   FOCUS
+----------------------------------------------------- */
+.focus-input:focus {
+    border: 2px solid green; /* input box on focus */
+    outline: none;           /* remove default outline */
+}
+
+/* -----------------------------------------------------
+   FIRST CHILD
+----------------------------------------------------- */
+ul li:first-child {
+    font-weight: bold;  /* only first child is bold */
+    color: darkblue;
+}
+
+/* -----------------------------------------------------
+   LANG
+----------------------------------------------------- */
+p:lang(fr) {
+    color: red;        /* French text styled red */
+}
+
+p:lang(en) {
+    color: green;      /* English text styled green */
+}

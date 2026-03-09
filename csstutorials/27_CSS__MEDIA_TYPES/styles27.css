@@ -1,0 +1,51 @@
+/* =====================================================
+   CSS MEDIA TYPES DEMO
+   Demonstrates @media rule and recognized media types
+===================================================== */
+
+/* Default style */
+.screen-example {
+    color: blue;
+    font-size: 20px;
+}
+
+.print-example {
+    color: green;
+    font-size: 20px;
+}
+
+/* -----------------------------------------------------
+   MEDIA RULE: SCREEN
+   Changes style when viewport width is less than 600px
+----------------------------------------------------- */
+@media screen and (max-width: 600px) {
+    .screen-example {
+        color: red;       /* text turns red on small screens */
+        font-size: 16px;  /* smaller font */
+    }
+}
+
+/* -----------------------------------------------------
+   MEDIA RULE: PRINT
+   Changes style when printing the document
+----------------------------------------------------- */
+@media print {
+    .print-example {
+        color: black;          /* black text for print */
+        font-size: 14px;       /* smaller font for paper */
+    }
+}
+
+/* -----------------------------------------------------
+   DOCUMENT LANGUAGE (LANG)
+   Optional example for styling based on language
+----------------------------------------------------- */
+p:lang(fr) {
+    font-style: italic;
+    color: purple;
+}
+
+p:lang(en) {
+    font-style: normal;
+    color: darkblue;
+}

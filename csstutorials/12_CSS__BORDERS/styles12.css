@@ -1,0 +1,50 @@
+/* =====================================================
+   CSS BORDERS DEMO
+   Demonstrates border-color, border-style, width, and shorthand
+===================================================== */
+
+/* Common box style */
+div {
+    width: 300px;
+    height: 80px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 80px;
+    font-weight: bold;
+}
+
+/* -----------------------------------------------------
+   BORDER-COLOR
+   Sets color of borders
+----------------------------------------------------- */
+.border-color {
+    border: 5px solid red; /* combined width + style + color */
+}
+
+/* -----------------------------------------------------
+   BORDER-STYLE
+   solid | dotted | dashed | double | groove | ridge | inset | outset | none
+----------------------------------------------------- */
+.border-style {
+    border-width: 5px;
+    border-style: dashed;  /* only style is changed */
+    border-color: rgb(217, 20, 20);   /* color specified separately */
+}
+
+/* -----------------------------------------------------
+   BORDER-WIDTH
+   Controls thickness of border
+----------------------------------------------------- */
+.border-width {
+    border-style: solid;   /* style must exist */
+    border-width: 20px;    /* thickness */
+    border-color: blue;
+}
+
+/* -----------------------------------------------------
+   BORDER SHORTHAND
+   border: width style color;
+----------------------------------------------------- */
+.border-shorthand {
+    border: 8px double green; /* all properties combined */
+}

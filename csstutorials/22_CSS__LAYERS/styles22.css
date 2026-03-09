@@ -1,0 +1,46 @@
+/* =====================================================
+   CSS LAYERS DEMO
+   Demonstrates z-index stacking of elements
+===================================================== */
+
+/* Common box style */
+.layer {
+    position: absolute; /* z-index works only on positioned elements */
+    width: 250px;
+    height: 100px;
+    line-height: 100px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    border: 2px solid black;
+}
+
+/* -----------------------------------------------------
+   BASE LAYER
+----------------------------------------------------- */
+.base-layer {
+    top: 50px;
+    left: 50px;
+    background-color: lightblue;
+    z-index: 1; /* lowest, appears behind others */
+}
+
+/* -----------------------------------------------------
+   MIDDLE LAYER
+----------------------------------------------------- */
+.middle-layer {
+    top: 80px;
+    left: 80px;
+    background-color: orange;
+    z-index: 5; /* above base layer */
+}
+
+/* -----------------------------------------------------
+   TOP LAYER
+----------------------------------------------------- */
+.top-layer {
+    top: 110px;
+    left: 110px;
+    background-color: green;
+    z-index: 10; /* on top of all */
+}

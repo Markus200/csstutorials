@@ -1,0 +1,46 @@
+/* =====================================================
+   CSS PAGED MEDIA DEMO
+   Demonstrates @page, page size, page breaks, widows/orphans
+===================================================== */
+
+/* -----------------------------------------------------
+   PAGE SETTINGS
+----------------------------------------------------- */
+@page {
+    size: A4;             /* standard A4 size */
+    margin: 2cm;          /* margins for printing */
+}
+
+/* -----------------------------------------------------
+   LEFT / RIGHT / FIRST PAGES
+----------------------------------------------------- */
+@page :first {
+    margin-top: 4cm;      /* larger top margin for first page */
+}
+
+@page :left {
+    margin-left: 3cm;     /* left page margin */
+}
+
+@page :right {
+    margin-right: 3cm;    /* right page margin */
+}
+
+/* -----------------------------------------------------
+   PAGE BREAKS
+----------------------------------------------------- */
+.break-before {
+    page-break-before: always;  /* starts on a new page */
+}
+
+.break-after {
+    page-break-after: always;   /* next element starts on a new page */
+}
+
+/* -----------------------------------------------------
+   WIDOWS AND ORPHANS
+----------------------------------------------------- */
+.widows-orphans {
+    widows: 2;    /* minimum 2 lines at top of page */
+    orphans: 2;   /* minimum 2 lines at bottom of page */
+}

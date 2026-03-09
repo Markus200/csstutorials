@@ -1,0 +1,25 @@
+/* CSS = Cascading Style Sheets */
+/* It controls colors, layout, spacing, fonts, etc */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    color: #333;
+    font-size: 18px;
+}
+
+button {
+    background-color: steelblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+}

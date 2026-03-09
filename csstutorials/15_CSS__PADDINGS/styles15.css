@@ -1,0 +1,52 @@
+/* =====================================================
+   CSS PADDINGS DEMO
+   Demonstrates padding, padding-top, padding-bottom,
+   padding-left, padding-right
+===================================================== */
+
+/* Common box style */
+div {
+    width: 300px;
+    height: 80px;
+    background-color: lightcoral;
+    border: 2px solid black;
+    text-align: center;
+    line-height: 80px;
+    font-weight: bold;
+    margin: 20px auto;
+}
+
+/* -----------------------------------------------------
+   PADDING (ALL SIDES)
+----------------------------------------------------- */
+.padding-all {
+    padding: 10px; /* adds space on all sides inside box */
+}
+
+/* -----------------------------------------------------
+   PADDING-TOP
+----------------------------------------------------- */
+.padding-top {
+    padding-top: 40px; /* space added above content */
+}
+
+/* -----------------------------------------------------
+   PADDING-BOTTOM
+----------------------------------------------------- */
+.padding-bottom {
+    padding-bottom: 8%; /* space added below content */
+}
+
+/* -----------------------------------------------------
+   PADDING-LEFT
+----------------------------------------------------- */
+.padding-left {
+    padding-left: 40px; /* space added to the left */
+}
+
+/* -----------------------------------------------------
+   PADDING-RIGHT
+----------------------------------------------------- */
+.padding-right {
+    padding-right: 40px; /* space added to the right */
+}

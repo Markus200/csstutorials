@@ -1,0 +1,96 @@
+/* =====================================================
+   ADVANCED CSS MODULE
+   Covers Counters, Multi-Column, Scroll Snap, Clip Paths, Advanced Animations
+===================================================== */
+
+/* 1️⃣ CSS COUNTERS */
+.counter-list {
+    counter-reset: my-counter; /* initialize counter */
+    list-style: none;           /* hide default numbering */
+    padding-left: 0;
+}
+
+.counter-list li {
+    counter-increment: my-counter; /* increment counter */
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.counter-list li::before {
+    content: counter(my-counter) ". "; /* display counter */
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* 2️⃣ MULTI-COLUMN LAYOUT */
+.multi-column {
+    column-count: 2;      /* two columns */
+    column-gap: 20px;     /* gap between columns */
+    column-rule: 2px solid #3498db; /* line between columns */
+    margin: 20px 0;
+}
+
+/* 3️⃣ SCROLL SNAP */
+.scroll-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory; /* horizontal snap */
+    gap: 10px;
+    border: 2px solid #333;
+    padding: 10px;
+}
+
+.scroll-item {
+    flex: 0 0 200px;      /* fixed width items */
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    scroll-snap-align: start; /* snap alignment */
+    text-align: center;
+}
+
+/* 4️⃣ CSS SHAPES & CLIP PATHS */
+.clip-shape {
+    width: 200px;
+    height: 200px;
+    background-color: #e74c3c;
+    clip-path: circle(50% at 50% 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* 5️⃣ ADVANCED ANIMATIONS */
+.animation-box {
+    width: 200px;
+    height: 100px;
+    background-color: #2ecc71;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    margin: 20px 0;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Keyframe for hover animation */
+.animation-box:hover {
+    animation: bounce 0.6s ease;
+    background-color: #27ae60;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    30% { transform: translateY(-15px); }
+    50% { transform: translateY(0); }
+    70% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+     
+}

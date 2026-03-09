@@ -1,0 +1,94 @@
+
+/* =====================================================
+   CSS TEXT DEMO
+   Demonstrates various text formatting properties
+===================================================== */
+
+
+/* -----------------------------------------------------
+   SET TEXT COLOR
+----------------------------------------------------- */
+.text-color {
+    color: blue;
+}
+
+
+/* -----------------------------------------------------
+   SET TEXT DIRECTION
+   ltr (left-to-right) | rtl (right-to-left)
+----------------------------------------------------- */
+.text-direction {
+    direction: rtl;
+}
+
+
+/* -----------------------------------------------------
+   SPACE BETWEEN CHARACTERS
+----------------------------------------------------- */
+.letter-spacing {
+    letter-spacing: 4px;
+}
+
+
+/* -----------------------------------------------------
+   SPACE BETWEEN WORDS
+----------------------------------------------------- */
+.word-spacing {
+    word-spacing: 10px;
+}
+
+
+/* -----------------------------------------------------
+   TEXT INDENT
+   Indents first line of paragraph
+----------------------------------------------------- */
+.text-indent {
+    text-indent: 40px;
+}
+
+
+/* -----------------------------------------------------
+   TEXT ALIGNMENT
+   left | right | center | justify
+----------------------------------------------------- */
+.text-align {
+    text-align: center;
+}
+
+
+/* -----------------------------------------------------
+   TEXT DECORATION
+   underline | overline | line-through | none
+----------------------------------------------------- */
+.text-decoration {
+    text-decoration: underline;
+}
+
+
+/* -----------------------------------------------------
+   TEXT CASES (TRANSFORM)
+   uppercase | lowercase | capitalize
+----------------------------------------------------- */
+.text-transform {
+    text-transform: uppercase;
+}
+
+
+/* -----------------------------------------------------
+   WHITE SPACE HANDLING
+   normal | nowrap | pre | pre-line
+----------------------------------------------------- */
+.white-space {
+    white-space: nowrap;
+}
+
+
+/* -----------------------------------------------------
+   TEXT SHADOW
+   horizontal vertical blur color
+----------------------------------------------------- */
+.text-shadow {
+    text-shadow: 2px 2px 5px gray;
+    font-size: 24px;
+}
+

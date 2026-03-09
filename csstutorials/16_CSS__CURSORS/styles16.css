@@ -1,0 +1,65 @@
+/* =====================================================
+   CSS CURSOR DEMO
+   Demonstrates different cursor styles
+===================================================== */
+
+/* Common style for all paragraphs */
+p {
+    width: 300px;
+    height: 50px;
+    line-height: 50px;
+    margin: 15px auto;
+    text-align: center;
+    background-color: lightgreen;
+    font-weight: bold;
+    border: 1px solid black;
+}
+
+/* -----------------------------------------------------
+   DEFAULT CURSOR
+----------------------------------------------------- */
+.default-cursor {
+    cursor: default; /* standard arrow pointer */
+}
+
+/* -----------------------------------------------------
+   POINTER CURSOR
+----------------------------------------------------- */
+.pointer-cursor {
+    cursor: pointer; /* hand icon, used for buttons/links */
+}
+
+/* -----------------------------------------------------
+   TEXT CURSOR
+----------------------------------------------------- */
+.text-cursor {
+    cursor: text; /* I-beam cursor for text selection */
+}
+
+/* -----------------------------------------------------
+   MOVE CURSOR
+----------------------------------------------------- */
+.move-cursor {
+    cursor: move; /* indicates draggable element */
+}
+
+/* -----------------------------------------------------
+   CROSSHAIR CURSOR
+----------------------------------------------------- */
+.crosshair-cursor {
+    cursor: crosshair; /* cross shape for precision selection */
+}
+
+/* -----------------------------------------------------
+   WAIT CURSOR
+----------------------------------------------------- */
+.wait-cursor {
+    cursor: wait; /* indicates loading */
+}
+
+/* -----------------------------------------------------
+   NOT-ALLOWED CURSOR
+----------------------------------------------------- */
+.not-allowed-cursor {
+    cursor: not-allowed; /* indicates forbidden action */
+}

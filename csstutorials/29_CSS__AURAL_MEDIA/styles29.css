@@ -1,0 +1,44 @@
+/* =====================================================
+   CSS AURAL MEDIA DEMO
+   Demonstrates azimuth, elevation, cue, pause, pitch, volume, speak, etc.
+===================================================== */
+
+/* -----------------------------------------------------
+   AZIMUTH & ELEVATION
+   Directional audio positioning
+----------------------------------------------------- */
+.azimuth {
+    azimuth: left;        /* audio comes from left */
+    elevation: 30deg;     /* 30 degree angle */
+}
+
+/* -----------------------------------------------------
+   CUE & PAUSE
+----------------------------------------------------- */
+.cue-pause {
+    cue-before: url("beep.wav");  /* sound before text */
+    cue-after: url("beep.wav");   /* sound after text */
+    pause-before: 2s;             /* silence before text */
+    pause-after: 2s;              /* silence after text */
+}
+
+/* -----------------------------------------------------
+   VOICE CONTROL
+----------------------------------------------------- */
+.voice-control {
+    pitch: 150%;          /* higher pitch */
+    pitch-range: 2;       /* variation in pitch */
+    volume: 80%;          /* volume level */
+    speech-rate: 1.2;     /* slightly faster */
+    richness: 4;          /* sound richness */
+    voice-family: "male"; /* choose voice */
+}
+
+/* -----------------------------------------------------
+   SPEAK PROPERTIES
+----------------------------------------------------- */
+.speak-properties {
+    speak: spell-out;      /* spell letters aloud */
+    speak-numeral: digits; /* read numbers as digits */
+    speak-punctuation: code; /* read punctuation as symbols */
+}

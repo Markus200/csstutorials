@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Dark & Light Theme Demo</title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="styles35.css">
+</head>
+<body>
+
+    <h1>CSS Dark & Light Theme Demo</h1>
+
+    <p class="theme-text">
+        This paragraph will automatically switch colors based on system theme.
+    </p>
+
+    <p class="manual-theme-text">
+        This paragraph demonstrates manual theme switching using a CSS class.
+    </p>
+
+    <!-- Toggle Button Example -->
+    <button id="theme-toggle">Toggle Manual Theme</button>
+
+    <script>
+        // Simple JS to toggle theme class
+        const btn = document.getElementById('theme-toggle');
+        btn.addEventListener('click', () => {
+            document.body.classList.toggle('manual-dark-theme');
+        });
+    </script>
+
+</body>
+</html>

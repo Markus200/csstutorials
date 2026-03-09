@@ -1,0 +1,59 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Inclusion Methods Demo</title>
+
+    <!-- ==========================================
+         EMBEDDED CSS (Internal CSS)
+         Using the <style> element inside <head>
+         This CSS applies only to this page
+    =========================================== -->
+    <style>
+        /* Embedded CSS Example */
+        .embedded-text {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- ==========================================
+         EXTERNAL CSS
+         Linking external stylesheet (index.css)
+         Best practice for real projects
+    =========================================== -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>CSS Inclusion Methods</h1>
+
+    <!-- EMBEDDED CSS usage -->
+    <p class="embedded-text">
+        This text is styled using EMBEDDED CSS.
+    </p>
+
+    <!-- INLINE CSS example -->
+    <p style="color: red; font-size: 18px;">
+        This text uses INLINE CSS.
+    </p>
+
+    <!-- EXTERNAL CSS usage -->
+    <p class="external-text">
+        This text is styled using EXTERNAL CSS.
+    </p>
+
+    <!-- IMPORTED CSS usage -->
+    <div class="imported-box">
+        This box uses IMPORTED CSS.
+    </div>
+
+    <!-- CSS overriding demonstration -->
+    <p id="override-example" class="external-text">
+        This text demonstrates CSS OVERRIDING.
+    </p>
+
+</body>
+</html>
+```

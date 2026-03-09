@@ -1,0 +1,51 @@
+/* =====================================================
+   CSS MARGINS DEMO
+   Demonstrates margin, margin-top, margin-bottom, margin-left, margin-right
+===================================================== */
+
+/* Common box style */
+div {
+    width: 300px;
+    height: 80px;
+    background-color: lightblue;
+    text-align: center;
+    line-height: 80px;
+    font-weight: bold;
+    margin: 10px auto; /* default spacing for all boxes */
+}
+
+/* -----------------------------------------------------
+   MARGIN (ALL SIDES)
+----------------------------------------------------- */
+.margin-all {
+    margin: 30px; /* applies to top, right, bottom, left */
+}
+
+/* -----------------------------------------------------
+   MARGIN-TOP
+----------------------------------------------------- */
+.margin-top {
+    margin-top: 100px
+  
+}
+
+/* -----------------------------------------------------
+   MARGIN-BOTTOM
+----------------------------------------------------- */
+.margin-bottom {
+    margin-bottom: 100px; /* adds space below */
+}
+
+/* -----------------------------------------------------
+   MARGIN-LEFT
+----------------------------------------------------- */
+.margin-left {
+    margin-left: 100px; /* adds space to the left */
+}
+
+/* -----------------------------------------------------
+   MARGIN-RIGHT
+----------------------------------------------------- */
+.margin-right {
+    margin-right: 80px; /* adds space to the right */
+}

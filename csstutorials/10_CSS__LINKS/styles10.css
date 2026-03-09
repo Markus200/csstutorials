@@ -1,0 +1,23 @@
+
+        /* ========= NORMAL LINK ========= */
+        a:link {
+            color: red;        /* default link color */
+            text-decoration: none;  /* remove underline */
+        }
+
+        /* ========= VISITED LINK ========= */
+        a:visited {
+            color: purple;      /* after user clicks */
+        }
+
+        /* ========= MOUSE OVER LINK ========= */
+        a:hover {
+            color: blue;         /* when mouse is over */
+            text-decoration: underline;
+        }
+
+        /* ========= ACTIVE LINK ========= */
+        a:active {
+            color: green;       /* while clicking */
+        }
+    

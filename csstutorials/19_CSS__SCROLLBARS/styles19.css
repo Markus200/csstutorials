@@ -1,0 +1,55 @@
+/* =====================================================
+   CSS SCROLLBARS DEMO
+   Demonstrates overflow and custom scrollbars
+===================================================== */
+
+/* Common style for scrollable boxes */
+div {
+    width: 400px;
+    height: 120px;
+    margin: 20px auto;
+    border: 2px solid black;
+    padding: 10px;
+    overflow: hidden; /* default */
+}
+
+/* -----------------------------------------------------
+   OVERFLOW AUTO
+   Scrollbar appears only when needed
+----------------------------------------------------- */
+.overflow-auto {
+    overflow: auto;
+}
+
+/* -----------------------------------------------------
+   OVERFLOW SCROLL
+   Always shows scrollbar
+----------------------------------------------------- */
+.overflow-scroll {
+    overflow: scroll;
+}
+
+/* -----------------------------------------------------
+   CUSTOM WEBKIT SCROLLBAR
+----------------------------------------------------- */
+.custom-scrollbar {
+    overflow: auto;
+    height: 150px;
+}
+
+/* WebKit scrollbar track */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 12px; /* width of vertical scrollbar */
+}
+
+/* WebKit scrollbar thumb (draggable part) */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: darkblue;
+    border-radius: 6px;
+}
+
+/* WebKit scrollbar track (background) */
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: lightgray;
+    border-radius: 6px;
+}

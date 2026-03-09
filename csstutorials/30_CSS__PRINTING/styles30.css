@@ -1,0 +1,42 @@
+/* =====================================================
+   CSS PRINTING DEMO
+   Demonstrates @page, page-breaks, print-specific styles
+===================================================== */
+
+/* -----------------------------------------------------
+   PRINT MEDIA QUERY
+   Styles applied only when printing
+----------------------------------------------------- */
+@media print {
+    body {
+        font-size: 12pt;        /* smaller font for print */
+        color: black;           /* black text for readability */
+        background: none;       /* remove background colors/images */
+    }
+
+    h1 {
+        font-size: 18pt;
+    }
+
+    p {
+        margin: 1cm 0;          /* spacing between paragraphs */
+    }
+
+    /* Page Breaks */
+    .page-break {
+        page-break-before: always; /* starts on a new page */
+    }
+
+    .avoid-break {
+        page-break-inside: avoid;  /* prevents splitting paragraph */
+    }
+}
+
+/* -----------------------------------------------------
+   PAGE SETTINGS
+   Optional: define margins and page size for printing
+----------------------------------------------------- */
+@page {
+    size: A4;       /* paper size */
+    margin: 2cm;    /* page margins */
+}

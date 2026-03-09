@@ -1,0 +1,51 @@
+/* =====================================================
+   CSS OUTLINES DEMO
+   Demonstrates outline-width, outline-style, outline-color, and shorthand
+===================================================== */
+
+/* Common box style */
+div {
+    width: 300px;
+    height: 80px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 80px;
+    font-weight: bold;
+    background-color: lightyellow;
+}
+
+/* -----------------------------------------------------
+   OUTLINE WIDTH
+----------------------------------------------------- */
+.outline-width {
+    outline-style: solid;   /* must set style to see outline */
+    outline-width: 10px;     /* thickness of outline */
+    outline-color: black;    /* default color */
+}
+
+/* -----------------------------------------------------
+   OUTLINE STYLE
+   solid | dotted | dashed | double | groove | ridge | inset | outset | none
+----------------------------------------------------- */
+.outline-style {
+    outline-style: ridge;
+    outline-width: 4px;
+    outline-color: darkblue;
+}
+
+/* -----------------------------------------------------
+   OUTLINE COLOR
+----------------------------------------------------- */
+.outline-color {
+    outline-style: solid;
+    outline-width: 3px;
+    outline-color: rgb(229, 196, 196);
+}
+
+/* -----------------------------------------------------
+   OUTLINE SHORTHAND
+   outline: width style color;
+----------------------------------------------------- */
+.outline-shorthand {
+    outline: 6px double green;
+}

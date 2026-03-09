@@ -1,0 +1,26 @@
+/* ========= IMAGE BORDER PROPERTY ========= */
+        /* Adds a border around the image */
+        .border-img {
+            border: 5px solid blue;   /* thickness, style, color */
+        }
+
+        /* ========= IMAGE HEIGHT PROPERTY ========= */
+        /* Sets the height of the image */
+        .height-img {
+            height: 150px;   /* fixed height */
+        }
+
+        /* ========= IMAGE WIDTH PROPERTY ========= */
+        /* Sets the width of the image */
+        .width-img {
+            width: 250px;    /* fixed width */
+        }
+
+        /* ========= OPACITY PROPERTY ========= */
+        /* Modern way to make image transparent */
+        .opacity-img {
+            opacity: 0.;    /* 0 = fully transparent, 1 = normal */
+        }
+
+        /* ========= -moz-opacity (OLD FIREFOX) ========= */
+        

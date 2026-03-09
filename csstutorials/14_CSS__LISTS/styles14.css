@@ -1,0 +1,57 @@
+/* =====================================================
+   CSS LISTS DEMO
+   Demonstrates list-style-type, position, image, shorthand, and marker-offset
+===================================================== */
+
+/* Common styles for all lists */
+ul {
+    width: 300px;
+    margin: 20px;
+    padding: 10px;
+}
+
+/* -----------------------------------------------------
+   1. LIST-STYLE-TYPE
+   disc | circle | square | decimal | roman | none
+----------------------------------------------------- */
+.list-type {
+    list-style-type: square; /* changes bullet style */
+}
+
+/* -----------------------------------------------------
+   2. LIST-STYLE-POSITION
+   inside | outside
+----------------------------------------------------- */
+.list-position {
+    list-style-type: disc;
+    list-style-position: inside; /* bullet inside text box */
+}
+
+/* -----------------------------------------------------
+   3. LIST-STYLE-IMAGE
+   Custom bullet image
+----------------------------------------------------- */
+.list-image {
+    list-style-image: url('https://via.placeholder.com/15'); /* custom image */
+}
+
+/* -----------------------------------------------------
+   4. LIST-STYLE SHORTHAND
+   list-style: type position image
+----------------------------------------------------- */
+.list-shorthand {
+    list-style: circle inside none; /* shorthand version */
+}
+
+/* -----------------------------------------------------
+   5. MARKER-OFFSET
+   Adjust distance between bullet and text
+   (supported in Firefox)
+----------------------------------------------------- */
+.marker-offset {
+    list-style-type: disc;
+    list-style-position: outside;
+    list-style-image: none;
+    /* marker-offset only works in Firefox */
+    -moz-marker-offset: 20px; 
+}

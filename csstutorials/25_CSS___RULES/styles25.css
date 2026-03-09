@@ -1,0 +1,46 @@
+/* =====================================================
+   CSS @ RULES DEMO
+   Demonstrates @import, @charset, @font-face, !important
+===================================================== */
+
+/* -----------------------------------------------------
+   CHARSET
+   Must be at the very top of CSS file
+----------------------------------------------------- */
+@charset "UTF-8";
+
+/* -----------------------------------------------------
+   IMPORT
+   Import external CSS (optional demo)
+----------------------------------------------------- */
+/* Example: @import url("external.css"); */
+
+/* -----------------------------------------------------
+   FONT-FACE
+   Using custom font
+----------------------------------------------------- */
+@font-face {
+    font-family: "MyCustomFont";
+    src: url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+}
+
+/* Apply custom font */
+.custom-font {
+    font-family: "MyCustomFont", sans-serif;
+    font-size: 24px;
+    color: darkblue;
+}
+
+/* -----------------------------------------------------
+   !IMPORTANT
+   Overrides other conflicting CSS rules
+----------------------------------------------------- */
+.important-example {
+    color: red !important;  /* will override any other color rule */
+    font-weight: bold;
+}
+
+/* Example of normal color rule that is overridden */
+.important-example {
+    color: green; /* overridden by !important */
+}

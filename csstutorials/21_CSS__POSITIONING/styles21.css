@@ -1,0 +1,55 @@
+/* =====================================================
+   CSS POSITIONING DEMO
+   Demonstrates relative, absolute, and fixed positioning
+===================================================== */
+
+/* Common box style */
+div {
+    width: 250px;
+    height: 80px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 80px;
+    font-weight: bold;
+    background-color: lightcoral;
+    border: 2px solid black;
+}
+
+/* -----------------------------------------------------
+   RELATIVE POSITION
+   Moves element relative to its normal location
+----------------------------------------------------- */
+.relative-box {
+    position: relative;
+    top: 20px;   /* moves down 20px from normal position */
+    left: 30px;  /* moves right 30px */
+    background-color: lightgreen;
+}
+
+/* -----------------------------------------------------
+   ABSOLUTE POSITION
+   Positions element relative to nearest positioned ancestor
+----------------------------------------------------- */
+.absolute-container {
+    position: relative; /* ancestor container must be positioned */
+    height: 200px;
+    background-color: lightblue;
+}
+
+.absolute-box {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    background-color: orange;
+}
+
+/* -----------------------------------------------------
+   FIXED POSITION
+   Stays in the same place relative to viewport
+----------------------------------------------------- */
+.fixed-box {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: yellow;
+}

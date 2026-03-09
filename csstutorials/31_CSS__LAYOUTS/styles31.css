@@ -1,0 +1,44 @@
+/* =====================================================
+   CSS LAYOUTS DEMO
+   Demonstrates a sample 3-column layout using floats
+===================================================== */
+
+/* Container styling */
+.column-container {
+    width: 100%;
+    overflow: hidden; /* clears floats */
+    border: 2px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Common column style */
+.column {
+    float: left;           /* float elements side by side */
+    width: 32%;            /* roughly 1/3 each with spacing */
+    margin: 1%;            /* spacing between columns */
+    background-color: lightblue;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #333;
+}
+
+/* Optional individual colors */
+.column-left {
+    background-color: lightcoral;
+}
+
+.column-center {
+    background-color: lightgreen;
+}
+
+.column-right {
+    background-color: lightyellow;
+}
+
+/* Clearfix for older browsers (optional) */
+.column-container::after {
+    content: "";
+    display: table;
+    clear: both;
+}

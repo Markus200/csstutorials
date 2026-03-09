@@ -1,0 +1,54 @@
+/* =====================================================
+   CSS FILTERS DEMO
+   Demonstrates opacity, blur, grayscale, invert, drop-shadow, glow
+===================================================== */
+
+/* Common style for images */
+img {
+    width: 150px;
+    height: 150px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+/* -----------------------------------------------------
+   ALPHA / OPACITY
+----------------------------------------------------- */
+.alpha {
+    filter: opacity(50%); /* semi-transparent */
+}
+
+/* -----------------------------------------------------
+   BLUR
+----------------------------------------------------- */
+.blur {
+    filter: blur(5px); /* blurs image */
+}
+
+/* -----------------------------------------------------
+   GRAYSCALE
+----------------------------------------------------- */
+.grayscale {
+    filter: grayscale(100%); /* converts image to black and white */
+}
+
+/* -----------------------------------------------------
+   INVERT
+----------------------------------------------------- */
+.invert {
+    filter: invert(100%); /* inverts colors */
+}
+
+/* -----------------------------------------------------
+   DROP SHADOW
+----------------------------------------------------- */
+.drop-shadow {
+    filter: drop-shadow(5px 5px 10px gray); /* shadow behind image */
+}
+
+/* -----------------------------------------------------
+   GLOW (Using drop-shadow with colored glow)
+----------------------------------------------------- */
+.glow {
+    filter: drop-shadow(0 0 10px cyan); /* neon-like glow */
+}

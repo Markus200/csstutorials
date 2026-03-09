@@ -1,0 +1,31 @@
+/* =====================================================
+   CSS BEST PRACTICES & WRAP-UP
+===================================================== */
+
+/* -----------------------------------------------------
+   Best Practices Paragraph
+----------------------------------------------------- */
+.best-practices {
+    font-size: 18px;
+    color: darkblue;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* -----------------------------------------------------
+   Practices List
+----------------------------------------------------- */
+.practices-list {
+    font-size: 16px;
+    color: black;
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+/* -----------------------------------------------------
+   General Tips:
+   - Organize CSS in sections with comments
+   - Use variables for colors and fonts if using modern CSS
+   - Test across browsers and devices
+   - Optimize CSS for performance
+----------------------------------------------------- */

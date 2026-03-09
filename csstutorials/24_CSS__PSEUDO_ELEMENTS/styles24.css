@@ -1,0 +1,41 @@
+/* =====================================================
+   CSS PSEUDO-ELEMENTS DEMO
+   Demonstrates ::first-line, ::first-letter, ::before, ::after
+===================================================== */
+
+/* -----------------------------------------------------
+   FIRST LINE
+----------------------------------------------------- */
+.first-line::first-line {
+    font-weight: bold;
+    color: darkblue;
+}
+
+/* -----------------------------------------------------
+   FIRST LETTER
+----------------------------------------------------- */
+.first-letter::first-letter {
+    font-size: 2em;
+    color: red;
+    font-weight: bold;
+}
+
+/* -----------------------------------------------------
+   BEFORE
+   Inserts content before the element
+----------------------------------------------------- */
+.before::before {
+    content: "👉 "; /* adds arrow before text */
+    font-weight: bold;
+    color: green;
+}
+
+/* -----------------------------------------------------
+   AFTER
+   Inserts content after the element
+----------------------------------------------------- */
+.after::after {
+    content: " ✅"; /* adds checkmark after text */
+    font-weight: bold;
+    color: blue;
+}

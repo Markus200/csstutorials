@@ -1,0 +1,73 @@
+ /* ===============================
+           BASIC TABLE STYLE
+        =============================== */
+
+        table {
+            width: 70%;
+            border: 2px solid black;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 10px;
+        }
+
+        /* ===============================
+           1. BORDER-COLLAPSE PROPERTY
+           Controls whether borders merge
+        =============================== */
+
+        .collapse {
+            border-collapse: collapse; /* borders become single */
+        }
+
+        .separate {
+            border-collapse: separate; /* default behavior */
+        }
+
+        /* ===============================
+           2. BORDER-SPACING PROPERTY
+           Space between table cells
+           (only works with separate)
+        =============================== */
+
+        .spacing {
+            border-collapse: separate;
+            border-spacing: 15px; /* space between cells */
+        }
+
+        /* ===============================
+           3. CAPTION-SIDE PROPERTY
+           Position of table caption
+        =============================== */
+
+        caption.top {
+            caption-side: top;   /* default */
+        }
+
+        caption.bottom {
+            caption-side: bottom; /* caption below table */
+        }
+
+        /* ===============================
+           4. EMPTY-CELLS PROPERTY
+           Show or hide borders of empty cells
+        =============================== */
+
+        .hide-empty td:empty {
+            empty-cells: hide;  /* hides empty cells */
+        }
+
+        /* ===============================
+           5. TABLE-LAYOUT PROPERTY
+           Controls table width algorithm
+        =============================== */
+
+        .fixed-layout {
+            table-layout: fixed; /* equal column width */
+            width: 70%;
+        }
+
+        .auto-layout {
+            table-layout: auto;  /* adjusts to content */
+        }

@@ -1,0 +1,81 @@
+
+/* =====================================================
+   CSS FONTS DEMO
+   Demonstrates various font properties
+===================================================== */
+
+
+/* -----------------------------------------------------
+   SET FONT FAMILY
+   Specifies the typeface of text
+----------------------------------------------------- */
+.font-family {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* -----------------------------------------------------
+   SET FONT STYLE
+   normal | italic | oblique
+----------------------------------------------------- */
+.font-style {
+    font-style: oblique;
+}
+
+
+/* -----------------------------------------------------
+   SET FONT VARIANT
+   normal | small-caps
+----------------------------------------------------- */
+.font-variant {
+    font-variant: small-caps;
+}
+
+
+/* -----------------------------------------------------
+   SET FONT WEIGHT
+   normal | bold | 100–900
+----------------------------------------------------- */
+.font-weight {
+    font-weight: 200;
+}
+
+
+/* -----------------------------------------------------
+   SET FONT SIZE
+   Controls text size
+----------------------------------------------------- */
+.font-size {
+    font-size: 24px;
+}
+
+
+/* -----------------------------------------------------
+   FONT SIZE ADJUST
+   Maintains readability when fallback fonts are used
+----------------------------------------------------- */
+.font-size-adjust {
+    font-size-adjust: 0.5;
+}
+
+
+/* -----------------------------------------------------
+   FONT STRETCH
+   Expands or condenses text width
+   (Not supported in all browsers)
+----------------------------------------------------- */
+.font-stretch {
+    font-stretch: expanded;
+}
+
+
+/* -----------------------------------------------------
+   FONT SHORTHAND PROPERTY
+   Combines multiple font properties
+   Order:
+   style variant weight size family
+----------------------------------------------------- */
+.font-shorthand {
+    font: italic small-caps bold 20px Arial, sans-serif;
+}
+

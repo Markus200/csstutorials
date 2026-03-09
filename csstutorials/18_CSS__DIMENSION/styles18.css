@@ -1,0 +1,63 @@
+/* =====================================================
+   CSS DIMENSION DEMO
+   Demonstrates height, width, line-height, min/max properties
+===================================================== */
+
+/* Common box style */
+div {
+    background-color: lightpink;
+    margin: 20px auto;
+    border: 2px solid black;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* -----------------------------------------------------
+   HEIGHT AND WIDTH
+----------------------------------------------------- */
+.height-width {
+    width: 100px;
+    height: 50px;
+}
+
+/* -----------------------------------------------------
+   LINE HEIGHT
+----------------------------------------------------- */
+.line-height {
+    width: 300px;
+    line-height: 50px; /* height of each line of text */
+}
+
+/* -----------------------------------------------------
+   MAX HEIGHT
+----------------------------------------------------- */
+.max-height {
+    width: 300px;
+    max-height: 80px; /* element cannot grow taller than 80px */
+    overflow: auto;   /* scroll if content exceeds max-height */
+}
+
+/* -----------------------------------------------------
+   MIN HEIGHT
+----------------------------------------------------- */
+.min-height {
+    width: 300px;
+    min-height: 120px; /* element cannot be shorter than 120px */
+}
+
+/* -----------------------------------------------------
+   MAX WIDTH
+----------------------------------------------------- */
+.max-width {
+    max-width: 250px; /* element cannot exceed this width */
+    border: 2px dashed green;
+}
+
+/* -----------------------------------------------------
+   MIN WIDTH
+----------------------------------------------------- */
+.min-width {
+    min-width: 200px; /* element cannot be smaller than this width */
+    border: 2px dotted blue;
+}

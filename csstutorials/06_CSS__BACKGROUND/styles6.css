@@ -1,0 +1,77 @@
+
+/* =====================================================
+   CSS BACKGROUND DEMO
+   Demonstrates different background properties
+===================================================== */
+
+
+/* Common style for all boxes */
+.box {
+    width: 400px;
+    height: 120px;
+    margin: 20px auto;
+    color: white;
+    text-align: center;
+    line-height: 120px;
+    font-weight: bold;
+}
+
+
+/* -----------------------------------------------------
+   BACKGROUND COLOR
+----------------------------------------------------- */
+.bg-color {
+    background-color: rgb(68, 142, 71);
+}
+
+
+/* -----------------------------------------------------
+   BACKGROUND IMAGE
+----------------------------------------------------- */
+.bg-image {
+    background-image: url("https://picsum.photos/400/120");
+    background-size: cover;
+}
+
+
+/* -----------------------------------------------------
+   BACKGROUND REPEAT
+   repeat | no-repeat | repeat-x | repeat-y
+----------------------------------------------------- */
+.bg-repeat {
+    background-image: url("https://picsum.photos/50");
+    background-repeat: no-repeat;
+    background-color: gray;
+}
+
+
+/* -----------------------------------------------------
+   BACKGROUND POSITION
+----------------------------------------------------- */
+.bg-position {
+    background-image: url("https://picsum.photos/100");
+    background-repeat: no-repeat;
+    background-position:  center;
+    background-color: rgb(24, 119, 119);
+}
+
+
+/* -----------------------------------------------------
+   BACKGROUND ATTACHMENT
+   scroll | fixed
+----------------------------------------------------- */
+.bg-attachment {
+    background-image: url("https://picsum.photos/800/600");
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+/* -----------------------------------------------------
+   BACKGROUND SHORTHAND
+   color image repeat position
+----------------------------------------------------- */
+.bg-shorthand {
+    background: teal url("https://picsum.photos/80") no-repeat center;
+}
+

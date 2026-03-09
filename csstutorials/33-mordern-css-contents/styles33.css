@@ -1,0 +1,105 @@
+/* =====================================================
+   MODERN CSS CONTINUATION MODULE
+   Covers Variables, Flexbox, Grid, Transitions, Dark Mode, Object-Fit, clamp(), Advanced Selectors
+===================================================== */
+
+/* 1️⃣ CSS VARIABLES */
+:root {
+    --main-color: #3498db;
+    --secondary-color: #e74c3c;
+    --font-stack: 'Arial', sans-serif;
+}
+
+.variables-example {
+    color: var(--main-color);
+    font-family: var(--font-stack);
+    font-size: 20px;
+}
+
+/* 2️⃣ FLEXBOX LAYOUT */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid #333;
+    margin: 20px 0;
+    padding: 10px;
+}
+
+.flex-item {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 20px;
+    flex: 1; /* items expand equally */
+    margin: 5px;
+    text-align: center;
+}
+
+/* 3️⃣ GRID LAYOUT */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.grid-item {
+    background-color: var(--main-color);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 4️⃣ TRANSITIONS & HOVER ANIMATION */
+.transition-button {
+    padding: 15px 25px;
+    font-size: 16px;
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.transition-button:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.1);
+}
+
+/* 5️⃣ OBJECT-FIT */
+.object-fit-example {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid black;
+}
+
+/* 6️⃣ DARK MODE */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+    }
+    .dark-mode-example {
+        color: #f1c40f;
+    }
+}
+
+/* 7️⃣ MODERN CSS FUNCTIONS */
+.clamp-example {
+    font-size: clamp(16px, 4vw, 24px);
+    color: var(--main-color);
+}
+
+/* 8️⃣ ADVANCED SELECTORS */
+.advanced-list li:nth-child(odd) {
+    background-color: #bdc3c7;
+}
+
+.advanced-list li:nth-child(even) {
+    background-color: #ecf0f1;
+}
+
+.advanced-list li:hover {
+    background-color: var(--secondary-color);
+    color: white;
+}
